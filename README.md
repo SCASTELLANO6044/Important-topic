@@ -21,6 +21,16 @@ Each No click multiplies Yes by 1.55 without a viewport cap. No remains reachabl
 
 Answers stay in the browser and reset on refresh. They are not sent anywhere.
 
+## ASCII Christmas tree
+
+Open `/christmas-tree/` for the Christmas animation inspired by the supplied Instagram reel. The tree grows in stages, followed by gold garlands, baubles, lights, a star, presents, and a Christmas greeting. The scene keeps rotating after it finishes assembling.
+
+Use the controls to pause, restart the sequence, toggle falling snow, or change the animation speed. Reduced-motion preferences show the completed scene paused; Play starts it explicitly. A static ASCII tree remains visible without JavaScript or Canvas support.
+
+Two rings of text orbit the tree: “I love you Dominika” and “I want to spend this and the rest of my Christmas together”. They follow the same playback controls and pass behind the branches as they rotate. Edit `ORBIT_MESSAGES` in `scene.ts` to change them.
+
+The animation lives in `app/christmas-tree/`. Geometry, colors, and reveal timing are in `scene.ts`; the page uses Canvas 2D and requires no additional runtime dependencies or remote media.
+
 ## Build
 
 ```sh
